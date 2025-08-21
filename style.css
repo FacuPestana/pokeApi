@@ -1,0 +1,126 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #f1f1f1;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    padding-top: 150px;
+}
+
+.caja {
+    background: #1e1e2f;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    border: 2px solid #ff3c3c;
+}
+
+.caja h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: #ff3c3c;
+    text-shadow: 0 0 5px rgba(255, 60, 60, 0.6);
+}
+
+.caja h1:hover {
+    text-decoration: underline;
+}
+
+.caja img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    background: #2a2a3d;
+    border-radius: 50%;
+    padding: 10px;
+    border: 2px solid #444;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caja img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px rgba(255, 60, 60, 0.5);
+}
+
+#info {
+    margin-top: 10px;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+#info p {
+    margin: 5px 0;
+    color: #ddd;
+    text-transform: capitalize;
+}
+
+.botones {
+    margin-top: 15px;
+}
+
+button {
+    background: #ff3c3c;
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 60, 60, 0.3);
+}
+
+button:hover {
+    background: #ff5757;
+    box-shadow: 0 4px 15px rgba(255, 87, 87, 0.5);
+    transform: translateY(-2px);
+}
+
+.barra-contenedor {
+    width: 100%;
+    background-color: #444;
+    border-radius: 10px;
+    margin-top: 15px;
+    height: 15px;
+    overflow: hidden;
+}
+
+#barra-progreso {
+    height: 100%;
+    width: 0%;
+    background-color: #ff3c3c;
+    transition: width 0.3s ease;
+}
+
+#reloj {
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2em;
+    font-weight: bold;
+    transition: all 0.4s ease;
+    color: #f1f1f1;
+}
+
+#reloj:hover {
+    color: #ff3c3c;
+    text-shadow: 0 0 10px rgba(255, 60, 60, 0.5);
+    background-color: white;
+    border-radius: 0;
+    padding: 5px 10px;
+    width: auto;
+    height: auto;
+    display: inline-block;
+}
